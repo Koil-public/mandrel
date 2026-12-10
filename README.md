@@ -74,6 +74,11 @@
 
 <p>Generate the documentation index:</p>
 
+<pre><code>plugins {
+    id 'net.mandrel' version '1.0.0'
+}</code></pre>
+
+
 <pre><code>./gradlew docIndex</code></pre>
 
 <p>Validate the generated index:</p>
