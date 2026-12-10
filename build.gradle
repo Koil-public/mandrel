@@ -1,0 +1,36 @@
+
+plugins {
+    id 'com.gradle.plugin-publish' version '2.2.1'
+}
+
+group = 'net.mandrel'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+gradlePlugin {
+    website = 'https://github.com/YOUR_USERNAME/mandrel'
+    vcsUrl = 'https://github.com/YOUR_USERNAME/mandrel'
+
+    plugins {
+        mandrel {
+            id = 'net.mandrel'
+            implementationClass = 'net.mandrel.MandrelPlugin'
+            displayName = 'Mandrel'
+            description = 'A collection of useful Gradle development tools, used by the KOIL team'
+            tags.set(['documentation', 'code-analysis', 'source-indexing', 'development'])
+        }
+    }
+}
+
+test {
+    useJUnitPlatform()
+}
