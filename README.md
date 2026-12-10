@@ -72,12 +72,13 @@
 
 <h2>Usage</h2>
 
-<p>Generate the documentation index:</p>
+<p>Add to your project:</p>
 
 <pre><code>plugins {
     id 'net.mandrel' version '1.0.0'
 }</code></pre>
 
+<p>Generate the documentation index:</p>
 
 <pre><code>./gradlew docIndex</code></pre>
 
