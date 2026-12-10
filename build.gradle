@@ -17,8 +17,8 @@ java {
 }
 
 gradlePlugin {
-    website = 'https://github.com/YOUR_USERNAME/mandrel'
-    vcsUrl = 'https://github.com/YOUR_USERNAME/mandrel'
+    website = 'https://github.com/Koil-public/mandrel'
+    vcsUrl = 'https://github.com/Koil-public/mandrel'
 
     plugins {
         mandrel {
